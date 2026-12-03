@@ -1,0 +1,22 @@
+version: '3'
+
+silent: true
+
+tasks:
+  build:
+    desc: '...'
+    cmds:
+      - 'npx vsce package'
+
+  prettier:
+    desc: '...'
+    cmds:
+      - 'npx prettier --print-width 100 --single-quote --write {{.CLI_ARGS}}'
+
+  format:
+    desc: '...'
+    cmds:
+      - task: prettier
+        vars: { CLI_ARGS: './**/*.json' }
+      - task: prettier
+        vars: { CLI_ARGS: '--plugin=@prettier/plugin-xml --parser xml ./**/*.tmLanguage' }

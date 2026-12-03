@@ -1,0 +1,9 @@
+.task
+.vscode
+node_modules
+
+.editorconfig
+.gitignore
+
+*.vsix
+taskfile.yml

@@ -1,0 +1,72 @@
+{
+    "name": "twig-language",
+    "displayName": "Twig Language (Syntax Highlighting)",
+    "description": "Twig Language (Syntax Highlighting)",
+    "version": "0.0.1",
+    "publisher": "ordinateio",
+    "license": "MIT",
+    "author": {
+        "name": "Ordinate IO",
+        "email": "ordinateio@yandex.ru"
+    },
+    "homepage": "https://github.com/ordinateio/vscode-twig-language",
+    "bugs": {
+        "url": "https://github.com/ordinateio/vscode-twig-language/issues"
+    },
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/ordinateio/vscode-twig-language.git"
+    },
+    "icon": "images/icon.png",
+    "engines": {
+        "vscode": "^1.85.0"
+    },
+    "categories": [
+        "Programming Languages"
+    ],
+    "keywords": [
+        "php",
+        "twig"
+    ],
+    "contributes": {
+        "languages": [
+            {
+                "id": "twig",
+                "aliases": [
+                    "Twig",
+                    "twig"
+                ],
+                "extensions": [
+                    ".twig",
+                    ".html.twig"
+                ],
+                "configuration": "./languages/twig.configuration.json"
+            }
+        ],
+        "grammars": [
+            {
+                "language": "twig",
+                "scopeName": "text.html.twig",
+                "path": "./syntaxes/twig.tmLanguage",
+                "embeddedLanguages": {
+                    "source.json": "json",
+                    "source.css": "css",
+                    "source.css.scss": "scss",
+                    "source.js": "javascript",
+                    "source.ts": "typescript"
+                }
+            }
+        ]
+    },
+    "capabilities": {
+        "untrustedWorkspaces": {
+            "supported": true
+        },
+        "virtualWorkspaces": true
+    },
+    "devDependencies": {
+        "@prettier/plugin-xml": "^3.4.2",
+        "@vscode/vsce": "^4.1.1",
+        "prettier": "^3.10.1"
+    }
+}
