@@ -1,8 +1,8 @@
 {
-    "name": "twig-language",
+    "name": "ordinateio-twig-language",
     "displayName": "Twig Language (Syntax Highlighting)",
     "description": "Twig Language (Syntax Highlighting)",
-    "version": "0.0.1",
+    "version": "0.0.2",
     "publisher": "ordinateio",
     "license": "MIT",
     "author": {

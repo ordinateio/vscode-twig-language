@@ -6,7 +6,7 @@ tasks:
   build:
     desc: '...'
     cmds:
-      - 'npx vsce package'
+      - 'npx vsce package --out build'
 
   prettier:
     desc: '...'

@@ -1,9 +1,9 @@
 .task
 .vscode
+
+build
 node_modules
 
 .editorconfig
 .gitignore
-
-*.vsix
 taskfile.yml

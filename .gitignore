@@ -1,4 +1,4 @@
 /.task
-/node_modules
 
-/*.vsix
+/build
+/node_modules
